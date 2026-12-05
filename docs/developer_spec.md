@@ -488,27 +488,27 @@ MBF21 defaults:
   - When on: the line flag 0x0800 clears extended flags (`flags &= 0x01ff`).
   - When off: the line flag 0x0800 means nothing.
 - comp_thingsectorlight: [PR](https://github.com/dsda-org/dsda-doom/pull/820)
-  - When on: sprites that are on sectors using Boom's floor/ceiling transfered light levels will use the average of those two values.
+  - When on: sprites that are on sectors using Boom's floor/ceiling transferred light levels will use the average of those two values.
   - When off: sprites will always be drawn with the Mobj's sector's light level.
 
 Summary of comp flags since mbf in pr+ and changes:
 
-| Name                  | Index | Default | Description                                                        |
-|-----------------------|-------|---------|--------------------------------------------------------------------|
-| comp_moveblock-       | 19    | 0       | Large negative displacements are mishandled                        |
-| comp_respawn*         | 20    | 0       | Creatures with no spawnpoint respawn at (0,0)                      |
-| comp_sound-           | 21    | 0       | Assorted sound errors                                              |
-| comp_666-             | 22    | 0       | Buggy pre-udoom boss checks                                        |
-| comp_soul*            | 23    | 0       | Lost souls do not bounce                                           |
-| comp_maskedanim-      | 24    | 0       | Two-sided midtextures don't animate                                |
-| comp_ouchface-        | 25    | 0       | Buggy vanilla ouchface code                                        |
-| comp_maxhealth-       | 26    | 0       | Max health in deh only applies to potions                          |
-| comp_translucency-    | 27    | 0       | Disable some predefined translucency                               |
-| comp_ledgeblock       | 28    | 1       | Ledges block ground enemies                                        |
-| comp_friendlyspawn    | 29    | 1       | A_Spawn new thing inherits friendliness                            |
-| comp_voodooscroller   | 30    | 0       | Voodoo dolls on slow scrollers move too slowly                     |
-| comp_reservedlineflag | 31    | 1       | Line flag 0x0800 clears extended flags                             |
-| comp_thingsectorlight | 32    | 0       | MObjs are lit according to the average of transferred light levels |
+| Name                  | Index | Default | Description                                                          |
+|-----------------------|-------|---------|----------------------------------------------------------------------|
+| comp_moveblock-       | 19    | 0       | Large negative displacements are mishandled                          |
+| comp_respawn*         | 20    | 0       | Creatures with no spawnpoint respawn at (0,0)                        |
+| comp_sound-           | 21    | 0       | Assorted sound errors                                                |
+| comp_666-             | 22    | 0       | Buggy pre-udoom boss checks                                          |
+| comp_soul*            | 23    | 0       | Lost souls do not bounce                                             |
+| comp_maskedanim-      | 24    | 0       | Two-sided midtextures don't animate                                  |
+| comp_ouchface-        | 25    | 0       | Buggy vanilla ouchface code                                          |
+| comp_maxhealth-       | 26    | 0       | Max health in deh only applies to potions                            |
+| comp_translucency-    | 27    | 0       | Disable some predefined translucency                                 |
+| comp_ledgeblock       | 28    | 1       | Ledges block ground enemies                                          |
+| comp_friendlyspawn    | 29    | 1       | A_Spawn new thing inherits friendliness                              |
+| comp_voodooscroller   | 30    | 0       | Voodoo dolls on slow scrollers move too slowly                       |
+| comp_reservedlineflag | 31    | 1       | Line flag 0x0800 clears extended flags                               |
+| comp_thingsectorlight | 32    | 0       | Sprites are lit according to the average of transferred light levels |
 
 - Comp options marked with a `-` have been deoptionalized in mbf21 (forced to `0`). Many of these have nothing to do with demo compatibility - others are simple bug fixes.
 - Comp options marked with a `*` are already implemented in EE.
